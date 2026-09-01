@@ -1,1 +1,19 @@
-Welcome to the Flowerie_bot wiki!
+# 🌸 Flowerie Bot Wiki
+
+> **Flowerie**：基于 DeepSeek API 的 QQ 群聊机器人（像真实群友一样聊天、识图、记记忆、用 MCP 工具上网、Web UI 管理）。当前版本 **v2.1.0**。
+
+## 快速入口
+
+| 页面 | 适合谁 |
+| --- | --- |
+| [[快速开始]] | 所有用户（10 分钟上手） |
+| [[插件开发完整指南]] | 插件开发者 |
+| [[Plugin-WebUI]] | 插件开发者（插件管理页，零 JS 红线） |
+| [[API-索引]] | 插件开发者（160 个语义方法） |
+| [[SDK-指南]] | 插件开发者（门面 + 缺口矩阵） |
+| [[安全模型]] | 管理员/开发者 |
+| [[配置说明]] | 管理员 |
+| [[人设与人格]] | 用户 |
+| [[表情包]] | 用户 |
+
+> 权威源：主仓库 [docs/](https://github.com/lingcat521/Flowerie_Bot/tree/main/docs)（随代码 CI/发布演进）；本 Wiki 为同源镜像。

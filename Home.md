@@ -1,6 +1,6 @@
 # 🌸 Flowerie Bot Wiki
 
-> **Flowerie**：基于 DeepSeek API 的 QQ 群聊机器人（像真实群友一样聊天、识图、记记忆、用 MCP 工具上网、Web UI 管理）。当前版本 **v2.1.0**。
+> **Flowerie**：基于 DeepSeek API 的 QQ 群聊机器人（像真实群友一样聊天、识图、记记忆、用 MCP 工具上网、Web UI 管理）。当前版本 **v2.1.0**（测试：**930 单测 + 37 黑盒验收**，CI 双绿）。
 
 ## 快速入口
 
